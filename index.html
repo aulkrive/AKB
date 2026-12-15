@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV. AKB — Perusahaan jasa transportasi dan logistik antar pulau di Indonesia. Pengiriman alat berat, kendaraan bermotor, dan kargo besar melalui jalur laut dan darat.">
+  <meta name="theme-color" content="#0F1B36">
+  <meta property="og:title" content="CV. AKB — Solusi Pengiriman Antar Pulau Indonesia">
+  <meta property="og:description" content="Layanan transportasi dan logistik antar pulau: alat berat, motor, mobil, dan kargo besar. Jalur laut, darat, dan kombinasi.">
+  <meta property="og:type" content="website">
+  <title>CV. AKB — Solusi Pengiriman Antar Pulau Indonesia</title>
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Three.js loaded from CDN as a single script tag (per spec) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" role="banner">
+    <div class="site-header__inner">
+      <a href="#beranda" class="brand" aria-label="CV. AKB — Beranda">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span>
+          CV. AKB
+          <span class="brand__sub">Inter-Island Logistics</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Navigasi utama">
+        <a class="nav__link" href="#beranda">Beranda</a>
+        <a class="nav__link" href="#layanan">Layanan</a>
+        <a class="nav__link" href="#tentang">Tentang Kami</a>
+        <a class="nav__link" href="#proses">Proses</a>
+        <a class="nav__link" href="#jangkauan">Jangkauan</a>
+        <a class="nav__link" href="#berita">Berita</a>
+        <a class="nav__link" href="#kontak">Kontak</a>
+        <a class="btn btn--primary" href="#quote" data-wa-link>Konsultasi Pengiriman</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav">
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="beranda">
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero__fallback" aria-hidden="true"></div>
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero__overlay"></div>
+
+      <div class="container">
+        <div class="hero__content">
+          <span class="eyebrow" style="color: var(--terracotta-light);">Transportasi &amp; Logistik Antar Pulau</span>
+          <h1 id="hero-headline">Solusi Pengiriman Antar Pulau, Menghubungkan Indonesia Bersama <span class="accent">CV. AKB</span>.</h1>
+          <p class="hero__sub" id="hero-sub">CV. AKB melayani pengiriman alat berat, kendaraan bermotor, dan berbagai kebutuhan logistik melalui jalur laut dan darat. Dengan layanan penjemputan dan pengantaran yang fleksibel, kami membantu pengiriman Anda sampai ke tujuan.</p>
+          <div class="hero__cta">
+            <a href="#quote" class="btn btn--primary btn--lg" data-wa-link>Konsultasi Sekarang</a>
+            <a href="#layanan" class="btn btn--ghost btn--lg">Lihat Layanan</a>
+          </div>
+
+          <div class="hero__stats" aria-label="Sorotan layanan">
+            <div class="hero__stat">
+              <span class="hero__stat-num">3</span>
+              <span class="hero__stat-label">Jalur Laut, Darat &amp; Kombinasi</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">7+</span>
+              <span class="hero__stat-label">Wilayah Pengiriman Indonesia</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num">Fleksibel</span>
+              <span class="hero__stat-label">Penjemputan &amp; Pengantaran</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span>↓</span>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="section" id="tentang" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-grid__media reveal">
+            <img src="assets/images/about.jpg" alt="Peta jangkauan pengiriman antar pulau Indonesia CV. AKB" loading="lazy" width="1200" height="900">
+          </div>
+          <div class="about__body reveal">
+            <span class="eyebrow">Tentang Kami</span>
+            <h2 id="about-title">Mengenal CV. AKB</h2>
+            <p id="about-body">CV. AKB adalah perusahaan jasa transportasi dan logistik yang bergerak dalam bidang pengiriman antar pulau di Indonesia. Kami melayani pengiriman alat berat, kendaraan bermotor, dan berbagai kebutuhan logistik melalui jalur laut dan darat. Dengan layanan penjemputan dan pengantaran yang fleksibel, kami berkomitmen membantu pelanggan mengirimkan barang hingga ke tujuan.</p>
+
+            <div class="about__features">
+              <div class="about__feature">
+                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                <span>Transportasi jalur laut &amp; darat</span>
+              </div>
+              <div class="about__feature">
+                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                <span>Pengiriman alat berat</span>
+              </div>
+              <div class="about__feature">
+                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                <span>Pengiriman kendaraan bermotor</span>
+              </div>
+              <div class="about__feature">
+                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                <span>Penjemputan &amp; pengantaran fleksibel</span>
+              </div>
+              <div class="about__feature">
+                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                <span>Pengiriman skala besar</span>
+              </div>
+              <div class="about__feature">
+                <span class="about__feature-icon" aria-hidden="true">✓</span>
+                <span>Solusi sesuai kebutuhan pelanggan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section section--tight" id="layanan" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Layanan Kami</span>
+          <h2 id="services-title">Kategori Layanan Transportasi</h2>
+          <p>Berikut estimasi harga awal untuk setiap kategori layanan. Biaya akhir menyesuaikan detail pengiriman dan dapat dikonsultasikan langsung dengan tim CV. AKB.</p>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <!-- services rendered dynamically by main.js -->
+          <noscript>
+            <p style="text-align:center;grid-column:1/-1;">Aktifkan JavaScript untuk melihat daftar layanan, atau hubungi CV. AKB langsung.</p>
+          </noscript>
+        </div>
+
+        <div class="price-notice reveal">
+          <div class="price-notice__icon" aria-hidden="true">!</div>
+          <p>Seluruh harga merupakan estimasi awal. Biaya akhir menyesuaikan jenis dan ukuran barang, berat atau dimensi kendaraan, jarak pengiriman, rute, serta kebutuhan penjemputan dan pengantaran.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE ==================== -->
+    <section class="section section--dark" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow" style="color: var(--terracotta-light);">Keunggulan Layanan</span>
+          <h2 id="why-title">Mengapa Memilih CV. AKB</h2>
+          <p>Pendekatan logistik yang fleksibel dan berorientasi pada kebutuhan pelanggan untuk pengiriman antar pulau di Indonesia.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">⚓</div>
+            <h3 class="feature-card__title">Jalur Laut dan Darat</h3>
+            <p class="feature-card__desc">Opsi transportasi fleksibel untuk pengiriman antar pulau melalui jalur laut, darat, atau kombinasinya.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">🚚</div>
+            <h3 class="feature-card__title">Penjemputan dan Pengantaran Fleksibel</h3>
+            <p class="feature-card__desc">Layanan penjemputan dan pengantaran disesuaikan dengan alamat dan kebutuhan pelanggan.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">📦</div>
+            <h3 class="feature-card__title">Melayani Pengiriman Skala Besar</h3>
+            <p class="feature-card__desc">Mendukung pengiriman volume besar, alat berat, dan multiple kendaraan dalam satu koordinasi.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-card__icon" aria-hidden="true">🤝</div>
+            <h3 class="feature-card__title">Solusi Pengiriman Sesuai Kebutuhan</h3>
+            <p class="feature-card__desc">Pengaturan transportasi dapat didiskusikan dan disesuaikan dengan kebutuhan spesifik pelanggan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROCESS ==================== -->
+    <section class="section section--dark" id="proses" aria-labelledby="process-title" style="background: var(--navy-soft);">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow" style="color: var(--terracotta-light);">Alur Pengiriman</span>
+          <h2 id="process-title">Proses Pengiriman CV. AKB</h2>
+          <p>Proses sederhana dari konsultasi awal hingga pengiriman sampai tujuan.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <div class="process-step__num">1</div>
+            <h3 class="process-step__title">Hubungi Kami</h3>
+            <p class="process-step__desc">Pelanggan menghubungi CV. AKB dan menjelaskan kebutuhan pengiriman.</p>
+            <div class="process-step__connector" aria-hidden="true"></div>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step__num">2</div>
+            <h3 class="process-step__title">Konsultasi Pengiriman</h3>
+            <p class="process-step__desc">Diskusi jenis kargo, asal, tujuan, serta kebutuhan penjemputan dan pengantaran.</p>
+            <div class="process-step__connector" aria-hidden="true"></div>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step__num">3</div>
+            <h3 class="process-step__title">Penawaran Harga</h3>
+            <p class="process-step__desc">CV. AKB memberikan penawaran harga berdasarkan detail pengiriman.</p>
+            <div class="process-step__connector" aria-hidden="true"></div>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step__num">4</div>
+            <h3 class="process-step__title">Pengaturan Pengiriman</h3>
+            <p class="process-step__desc">Transportasi dan logistik dikoordinasikan sesuai kesepakatan.</p>
+            <div class="process-step__connector" aria-hidden="true"></div>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step__num">5</div>
+            <h3 class="process-step__title">Pengiriman ke Tujuan</h3>
+            <p class="process-step__desc">Kargo diangkut sesuai pengaturan yang disepakati hingga tujuan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COVERAGE ==================== -->
+    <section class="section" id="jangkauan" aria-labelledby="coverage-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Jangkauan Pengiriman</span>
+          <h2 id="coverage-title">Cakupan Pengiriman Antar Pulau</h2>
+          <p>Berikut adalah wilayah-wilayah sebagai contoh ilustrasi jangkauan pengiriman antar pulau Indonesia. Ketersediaan rute spesifik dapat dikonsultasikan langsung dengan tim CV. AKB.</p>
+        </div>
+
+        <div class="coverage-grid">
+          <div class="coverage-map reveal">
+            <img src="assets/images/about.jpg" alt="Ilustrasi peta jangkauan pengiriman antar pulau Indonesia" loading="lazy" width="1200" height="900">
+          </div>
+          <div class="reveal">
+            <div class="coverage-list">
+              <div class="coverage-item"><span class="coverage-item__dot"></span>Sumatra</div>
+              <div class="coverage-item"><span class="coverage-item__dot"></span>Jawa</div>
+              <div class="coverage-item"><span class="coverage-item__dot"></span>Kalimantan</div>
+              <div class="coverage-item"><span class="coverage-item__dot"></span>Sulawesi</div>
+              <div class="coverage-item"><span class="coverage-item__dot"></span>Bali &amp; Nusa Tenggara</div>
+              <div class="coverage-item"><span class="coverage-item__dot"></span>Maluku</div>
+              <div class="coverage-item"><span class="coverage-item__dot"></span>Papua</div>
+            </div>
+            <div class="coverage-notice">
+              <strong>Catatan:</strong> Jangkauan dan ketersediaan rute pengiriman dapat dikonsultasikan langsung dengan tim CV. AKB.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== QUOTATION FORM ==================== -->
+    <section class="section section--olive" id="quote" aria-labelledby="quote-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow" style="color: var(--terracotta-light);">Permintaan Penawaran</span>
+          <h2 id="quote-title">Estimasi &amp; Permintaan Pengiriman</h2>
+          <p>Isi formulir di bawah untuk meminta penawaran pengiriman. Anda akan diarahkan ke WhatsApp CV. AKB dengan pesan yang sudah otomatis berisi detail permintaan Anda.</p>
+        </div>
+
+        <div class="quote-wrapper reveal">
+          <form id="quotation-form" novalidate>
+            <div class="quote-grid">
+              <div class="form-field">
+                <label class="form-label" for="q-name">Nama <span class="req">*</span></label>
+                <input class="form-input" type="text" id="q-name" name="name" maxlength="100" autocomplete="name" required>
+                <span class="form-error" data-error-for="name"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="q-whatsapp">Nomor WhatsApp <span class="req">*</span></label>
+                <input class="form-input" type="tel" id="q-whatsapp" name="whatsapp" maxlength="20" autocomplete="tel" placeholder="08xxxxxxxxxx" required>
+                <span class="form-error" data-error-for="whatsapp"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="q-category">Kategori Kiriman <span class="req">*</span></label>
+                <select class="form-select" id="q-category" name="category" required>
+                  <option value="">— Pilih kategori —</option>
+                  <option value="heavy">Alat Berat (Heavy Equipment)</option>
+                  <option value="motorcycle">Sepeda Motor (Motorcycle)</option>
+                  <option value="car">Mobil (Car)</option>
+                  <option value="other">Lainnya (Other)</option>
+                </select>
+                <span class="form-error" data-error-for="category"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="q-dimensions">Estimasi Dimensi / Jumlah</label>
+                <input class="form-input" type="text" id="q-dimensions" name="dimensions" maxlength="200" placeholder="Contoh: 1 unit, dimensi 4x2x2 m">
+                <span class="form-error" data-error-for="dimensions"></span>
+              </div>
+              <div class="form-field form-field--full">
+                <label class="form-label" for="q-cargoDescription">Deskripsi Kiriman <span class="req">*</span></label>
+                <textarea class="form-textarea" id="q-cargoDescription" name="cargoDescription" maxlength="500" rows="2" placeholder="Jenis barang/kendaraan, merek, kondisi, dll." required></textarea>
+                <span class="form-error" data-error-for="cargoDescription"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="q-origin">Asal (Kota/Pelabuhan) <span class="req">*</span></label>
+                <input class="form-input" type="text" id="q-origin" name="origin" maxlength="200" placeholder="Contoh: Jakarta" required>
+                <span class="form-error" data-error-for="origin"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="q-destination">Tujuan (Kota/Pelabuhan) <span class="req">*</span></label>
+                <input class="form-input" type="text" id="q-destination" name="destination" maxlength="200" placeholder="Contoh: Surabaya" required>
+                <span class="form-error" data-error-for="destination"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="q-pickupAddress">Alamat Penjemputan</label>
+                <textarea class="form-textarea" id="q-pickupAddress" name="pickupAddress" maxlength="300" rows="2" placeholder="Alamat lengkap penjemputan (opsional)"></textarea>
+                <span class="form-error" data-error-for="pickupAddress"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="q-deliveryAddress">Alamat Pengantaran</label>
+                <textarea class="form-textarea" id="q-deliveryAddress" name="deliveryAddress" maxlength="300" rows="2" placeholder="Alamat lengkap pengantaran (opsional)"></textarea>
+                <span class="form-error" data-error-for="deliveryAddress"></span>
+              </div>
+              <div class="form-field form-field--full">
+                <label class="form-label" for="q-notes">Catatan Tambahan</label>
+                <textarea class="form-textarea" id="q-notes" name="notes" maxlength="500" rows="2" placeholder="Jadwal pengiriman, permintaan khusus, dll."></textarea>
+                <span class="form-error" data-error-for="notes"></span>
+              </div>
+
+              <!-- Live price estimate display -->
+              <div class="price-estimate" id="price-estimate" style="display:none;">
+                <div>
+                  <div class="price-estimate__label">Estimasi Harga Awal</div>
+                  <div class="price-estimate__value" id="price-estimate-value">—</div>
+                </div>
+                <div class="price-estimate__hint">Estimasi awal berdasarkan kategori. Harga akhir dikonfirmasi tim CV. AKB.</div>
+              </div>
+            </div>
+
+            <div class="quote-notice">
+              <strong>Penting:</strong> Estimasi harga yang ditampilkan merupakan kisaran awal dan bukan penawaran resmi. Harga akhir akan dikonfirmasi oleh tim CV. AKB berdasarkan detail pengiriman.
+            </div>
+
+            <div class="quote-actions">
+              <button type="submit" class="btn btn--primary btn--lg">Kirim Permintaan melalui WhatsApp</button>
+              <div class="quote-feedback" id="quote-feedback" role="status" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section class="section" id="testimoni" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="eyebrow">Testimoni</span>
+          <h2 id="testimonials-title">Apa Kata Pelanggan Kami</h2>
+          <p>Berikut adalah testimoni contoh untuk demonstrasi. Admin dapat menggantinya dengan testimoni pelanggan sebenarnya melalui dasbor.</p>
+        </div>
+
+        <div class="testimonials-grid" id="testimonials-grid">
+          <!-- testimonials rendered dynamically -->
+        </div>
+
+        <p style="text-align:center;margin-top:32px;font-size:0.85rem;color:var(--muted);">
+          Testimoni di atas adalah konten demonstrasi dan bukan ulasan pelanggan yang terverifikasi.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== NEWS / ARTICLES ==================== -->
+    <section class="section section--tight" id="berita" aria-labelledby="articles-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Informasi Terbaru</span>
+          <h2 id="articles-title">Berita &amp; Artikel</h2>
+          <p>Informasi seputar pengiriman, tips transportasi, dan berita perusahaan dari CV. AKB.</p>
+        </div>
+
+        <div class="articles-grid" id="articles-grid">
+          <!-- articles rendered dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA BANNER ==================== -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div>
+            <h2 id="cta-title">Siap Mengirimkan Barang Anda?</h2>
+            <p>Konsultasikan kebutuhan pengiriman Anda dengan tim CV. AKB. Kami siap membantu mengatur transportasi antar pulau sesuai kebutuhan Anda.</p>
+          </div>
+          <div class="cta-banner__actions">
+            <a href="#quote" class="btn btn--white btn--lg">Minta Penawaran</a>
+            <a href="#kontak" class="btn btn--outline-white btn--lg">Hubungi Kami</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="section" id="kontak" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Hubungi Kami</span>
+          <h2 id="contact-title">Kontak CV. AKB</h2>
+          <p>Hubungi tim CV. AKB untuk konsultasi pengiriman, penawaran harga, atau pertanyaan lainnya.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">💬</div>
+              <div>
+                <div class="contact-info__label">WhatsApp</div>
+                <div class="contact-info__value">
+                  <a id="contact-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">
+                    <span id="contact-whatsapp-value">—</span>
+                  </a>
+                  <span class="contact-info__placeholder" id="contact-whatsapp-placeholder">Belum dikonfigurasi — isi di dasbor admin</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">✉</div>
+              <div>
+                <div class="contact-info__label">Email</div>
+                <div class="contact-info__value">
+                  <a id="contact-email-value" href="mailto:">—</a>
+                  <span class="contact-info__placeholder" id="contact-email-placeholder">Belum dikonfigurasi</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">☎</div>
+              <div>
+                <div class="contact-info__label">Telepon</div>
+                <div class="contact-info__value">
+                  <span id="contact-phone-value">—</span>
+                  <span class="contact-info__placeholder" id="contact-phone-placeholder">Belum dikonfigurasi</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">📍</div>
+              <div>
+                <div class="contact-info__label">Alamat Kantor</div>
+                <div class="contact-info__value">
+                  <span id="contact-address-value">—</span>
+                  <span class="contact-info__placeholder" id="contact-address-placeholder">Belum dikonfigurasi</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <div class="quote-wrapper" style="padding:36px;">
+              <h3 style="margin-bottom:8px;">Konsultasi Pengiriman</h3>
+              <p style="margin-bottom:24px;color:var(--muted);">Diskusikan kebutuhan pengiriman Anda langsung melalui WhatsApp. Tim kami siap membantu.</p>
+              <p style="margin-bottom:12px;">Layanan yang tersedia:</p>
+              <ul style="list-style:disc;padding-left:24px;margin-bottom:24px;color:var(--muted);">
+                <li>Pengiriman alat berat</li>
+                <li>Pengiriman sepeda motor &amp; mobil</li>
+                <li>Pengiriman kargo skala besar</li>
+                <li>Penjemputan &amp; pengantaran fleksibel</li>
+                <li>Jalur laut, darat, dan kombinasi</li>
+              </ul>
+              <a href="#quote" class="btn btn--primary btn--block btn--lg" data-wa-link>Konsultasi Sekarang</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#beranda" class="brand" aria-label="CV. AKB — Beranda">
+            <span class="brand__mark" aria-hidden="true">A</span>
+            <span>
+              <span data-company-name>CV. AKB</span>
+              <span class="brand__sub">Inter-Island Logistics</span>
+            </span>
+          </a>
+          <p id="footer-description">CV. AKB menyediakan solusi pengiriman antar pulau untuk alat berat, kendaraan bermotor, dan kebutuhan logistik lainnya melalui jalur laut dan darat di seluruh Indonesia.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#proses">Proses</a></li>
+            <li><a href="#jangkauan">Jangkauan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#layanan">Pengiriman Alat Berat</a></li>
+            <li><a href="#layanan">Pengiriman Sepeda Motor</a></li>
+            <li><a href="#layanan">Pengiriman Mobil</a></li>
+            <li><a href="#quote">Permintaan Penawaran</a></li>
+            <li><a href="#kontak">Konsultasi</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><strong>WhatsApp:</strong> <span id="footer-whatsapp">Belum dikonfigurasi</span></li>
+            <li><strong>Email:</strong> <span id="footer-email">Belum dikonfigurasi</span></li>
+            <li><strong>Alamat:</strong> <span id="footer-address">Belum dikonfigurasi</span></li>
+            <li><a href="admin.html" style="color:var(--terracotta);">Admin Dashboard →</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2024</span> CV. AKB. Seluruh hak cipta dilindungi.</span>
+        <span>Dibuat untuk demonstrasi — konten dapat diganti melalui dasbor admin.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script src="js/storage.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/quotation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin Dashboard CV. AKB — Manajemen layanan, artikel, dan pengaturan situs.">
+  <meta name="theme-color" content="#0F1B36">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin — CV. AKB Dashboard</title>
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <!-- ==================== LOGIN PAGE ==================== -->
+  <div id="login-page" class="login-page">
+    <div class="login-page__brand">
+      <a href="index.html" class="brand" aria-label="CV. AKB — Kembali ke situs">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span>
+          CV. AKB
+          <span class="brand__sub">Admin Dashboard</span>
+        </span>
+      </a>
+      <div>
+        <h1>Selamat Datang Kembali</h1>
+        <p>Masuk ke dasbor admin untuk mengelola layanan, artikel, dan informasi perusahaan pada situs CV. AKB.</p>
+      </div>
+      <div class="login-page__brand-footer">
+        &copy; <span id="login-year">2024</span> CV. AKB. Dashboard demonstrasi.
+      </div>
+    </div>
+
+    <div class="login-form-wrap">
+      <div class="login-card">
+        <h2>Masuk ke Akun</h2>
+        <p class="login-card__sub">Gunakan kredensial demonstrasi untuk masuk.</p>
+
+        <div class="login-error" id="login-error" role="alert"></div>
+
+        <form id="login-form" novalidate>
+          <div class="form-field">
+            <label class="form-label" for="login-username">Username</label>
+            <input class="form-input" type="text" id="login-username" name="username" autocomplete="username" required>
+          </div>
+          <div class="form-field">
+            <label class="form-label" for="login-password">Password</label>
+            <input class="form-input" type="password" id="login-password" name="password" autocomplete="current-password" required>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">Masuk</button>
+        </form>
+
+        <div class="login-demo-hint">
+          <strong>Demonstrasi Saja:</strong> Username <code>admin</code> · Password <code>akb2024</code>.
+          Sistem ini TIDAK aman untuk produksi. Lihat README untuk batasan keamanan.
+        </div>
+
+        <a href="index.html" class="login-back">← Kembali ke situs publik</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== DASHBOARD ==================== -->
+  <div id="dashboard" class="dashboard" style="display:none;">
+
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="Navigasi admin">
+      <a href="index.html" class="brand" aria-label="CV. AKB — Kembali ke situs">
+        <span class="brand__mark" aria-hidden="true">A</span>
+        <span>
+          CV. AKB
+          <span class="brand__sub">Admin Panel</span>
+        </span>
+      </a>
+
+      <nav class="sidebar__nav">
+        <a class="sidebar__link is-active" data-view="overview" href="#overview">
+          <span class="sidebar__link-icon" aria-hidden="true">■</span> Ringkasan
+        </a>
+        <a class="sidebar__link" data-view="services" href="#services">
+          <span class="sidebar__link-icon" aria-hidden="true">⚙</span> Layanan
+        </a>
+        <a class="sidebar__link" data-view="articles" href="#articles">
+          <span class="sidebar__link-icon" aria-hidden="true">✎</span> Artikel
+        </a>
+        <a class="sidebar__link" data-view="settings" href="#settings">
+          <span class="sidebar__link-icon" aria-hidden="true">⚙</span> Pengaturan
+        </a>
+        <a class="sidebar__link" href="index.html" target="_blank" rel="noopener">
+          <span class="sidebar__link-icon" aria-hidden="true">↗</span> Lihat Situs
+        </a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <div class="sidebar__user">Masuk sebagai: <strong>admin</strong></div>
+        <button class="btn btn--ghost btn--sm btn--block" id="btn-logout">Keluar</button>
+      </div>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+
+      <!-- OVERVIEW -->
+      <section class="view is-active" id="view-overview" aria-labelledby="overview-h">
+        <div class="main__head">
+          <div class="main__title">
+            <h1 id="overview-h">Ringkasan Dashboard</h1>
+            <p>Selamat datang di panel admin CV. AKB.</p>
+          </div>
+          <div class="main__actions">
+            <button class="btn menu-toggle" id="menu-toggle" aria-label="Buka menu">≡</button>
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-card__icon" aria-hidden="true">⚙</div>
+            <div class="stat-card__label">Total Layanan</div>
+            <div class="stat-card__value" id="stat-services">0</div>
+            <div class="stat-card__delta" id="stat-published-services">— published</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__icon" aria-hidden="true">✎</div>
+            <div class="stat-card__label">Artikel Published</div>
+            <div class="stat-card__value" id="stat-articles">0</div>
+            <div class="stat-card__delta">sudah dipublikasi</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__icon" aria-hidden="true">📄</div>
+            <div class="stat-card__label">Artikel Draft</div>
+            <div class="stat-card__value" id="stat-drafts">0</div>
+            <div class="stat-card__delta">menunggu publikasi</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__icon" aria-hidden="true">★</div>
+            <div class="stat-card__label">Testimoni</div>
+            <div class="stat-card__value" id="stat-testimonials">3</div>
+            <div class="stat-card__delta">konten demo</div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <h3 class="panel__title">Aktivitas Terbaru</h3>
+          </div>
+          <div class="activity-list" id="activity-list">
+            <div class="table-empty">Memuat...</div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <h3 class="panel__title">Aksi Cepat</h3>
+          </div>
+          <div class="main__actions">
+            <button class="btn btn--primary" id="btn-add-service">+ Tambah Layanan</button>
+            <button class="btn btn--secondary" id="btn-add-article">+ Tambah Artikel</button>
+            <a class="btn btn--ghost" href="index.html" target="_blank" rel="noopener">Lihat Situs ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="view" id="view-services" aria-labelledby="services-h">
+        <div class="main__head">
+          <div class="main__title">
+            <h1 id="services-h">Manajemen Layanan</h1>
+            <p>Tambah, ubah, atau hapus layanan transportasi yang tampil di situs publik.</p>
+          </div>
+          <div class="main__actions">
+            <button class="btn menu-toggle" aria-label="Buka menu">≡</button>
+            <button class="btn btn--primary" id="btn-add-service">+ Tambah Layanan</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <h3 class="panel__title">Daftar Layanan</h3>
+          </div>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:80px;">Gambar</th>
+                  <th>Judul</th>
+                  <th>Estimasi Harga</th>
+                  <th>Status</th>
+                  <th style="width:160px;">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="services-tbody">
+                <tr><td colspan="5" class="table-empty">Memuat...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ARTICLES -->
+      <section class="view" id="view-articles" aria-labelledby="articles-h">
+        <div class="main__head">
+          <div class="main__title">
+            <h1 id="articles-h">Manajemen Artikel</h1>
+            <p>Tambah, ubah, atau hapus artikel dan berita yang tampil di situs publik.</p>
+          </div>
+          <div class="main__actions">
+            <button class="btn menu-toggle" aria-label="Buka menu">≡</button>
+            <button class="btn btn--primary" id="btn-add-article">+ Tambah Artikel</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <h3 class="panel__title">Daftar Artikel</h3>
+          </div>
+          <div class="data-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:80px;">Gambar</th>
+                  <th>Judul</th>
+                  <th>Tanggal</th>
+                  <th>Status</th>
+                  <th style="width:160px;">Aksi</th>
+                </tr>
+              </thead>
+              <tbody id="articles-tbody">
+                <tr><td colspan="5" class="table-empty">Memuat...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="view" id="view-settings" aria-labelledby="settings-h">
+        <div class="main__head">
+          <div class="main__title">
+            <h1 id="settings-h">Pengaturan</h1>
+            <p>Konfigurasi kontak, teks utama, dan manajemen data situs.</p>
+          </div>
+          <div class="main__actions">
+            <button class="btn menu-toggle" aria-label="Buka menu">≡</button>
+          </div>
+        </div>
+        <!-- settings rendered dynamically by admin.js renderSettings() -->
+      </section>
+
+    </main>
+  </div>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <script src="js/storage.js" defer></script>
+  <script src="js/admin.js" defer></script>
+
+  <script>
+    // Set current year in login footer
+    document.addEventListener('DOMContentLoaded', function () {
+      var y = document.getElementById('login-year');
+      if (y) y.textContent = new Date().getFullYear();
+    });
+  </script>
+
+</body>
+</html>
